@@ -12,7 +12,7 @@ chroma_db/
 
 # --- Scripts et fichiers de travail personnels ---
 # Ces dossiers et fichiers semblent etre des outils de preparation
-
+fine_tuning/
 audit_report.txt
 img.jpeg
 .env
