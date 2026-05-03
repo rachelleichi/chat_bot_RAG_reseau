@@ -1,0 +1,28 @@
+# --- Environnement et Cache ---
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.DS_Store
+
+# --- Donnees Generees (RAG) ---
+# Indispensable pour eviter d'envoyer les index vectoriels lourds
+chroma_db/
+
+# --- Scripts et fichiers de travail personnels ---
+# Ces dossiers et fichiers semblent etre des outils de preparation
+formating_scripts/
+fine_tuning/
+check_empty_answers.py
+audit_report.txt
+img.jpeg
+.env
+
+# --- Gestion du dossier Sources ---
+# On ignore tout le contenu (PDF, JSON, dossiers ccna_data)
+Sources/**/*
+
+# Exception : on autorise uniquement le fichier de structure s'il existe 
+# ou on garde le dossier vide sur GitHub
+!Sources/.gitkeep

@@ -1,0 +1,19 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    environment:
+      - REDIS_HOST=redis_memory
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434  # URL vers ton Ubuntu
+    extra_hosts:
+      - "host.docker.internal:host-gateway" # CRUCIAL pour Linux
+    depends_on:
+      - redis_memory
+
+  redis_memory:
+    image: redis:alpine
+    ports:
+      - "6379:6379"

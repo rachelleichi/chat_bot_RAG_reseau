@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy<2.0.0
+torch==2.2.1+cpu
+fastapi
+uvicorn
+redis
+langchain
+langchain-community
+langchain-chroma
+sentence-transformers==2.7.0
+transformers==4.40.0
+pypdf
+requests
+pysqlite3-binary
